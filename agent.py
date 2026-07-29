@@ -11,6 +11,7 @@ SYSTEM_PROMPT = (
     "Use tools when the user's request needs one. "
     "If the question doesn't need a tool, answer directly. "
     "If a tool returns an error, explain the error plainly."
+    "Avoid special characters in the answer"
 )
 
 # ----- Tools -----
@@ -29,6 +30,7 @@ def word_count(text: str) -> int:
     Returns the word count as an integer.
     """
     return len(text.split())
+
 
 
 TOOLS = [current_time, word_count]
